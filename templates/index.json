@@ -1,0 +1,346 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_hero": {
+          "type": "heading",
+          "settings": {
+            "heading": "Experiencias de compra premium para tu día a día",
+            "heading_size": "h1"
+          }
+        },
+        "text_hero": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Diseño limpio, productos seleccionados y envío confiable para elevar cada pedido.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "buttons_hero": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Comprar ahora",
+            "button_link_1": "/collections/all",
+            "button_style_secondary_1": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_hero",
+        "text_hero",
+        "buttons_hero"
+      ],
+      "settings": {
+        "image_overlay_opacity": 6,
+        "image_height": "medium",
+        "desktop_content_position": "top-left",
+        "show_text_box": true,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "image_behavior": "ambient",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false,
+        "padding_top": 88,
+        "padding_bottom": 88
+      }
+    },
+    "multicolumn_RUjpY8": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_JYN3w8": {
+          "type": "column",
+          "settings": {
+            "icon": "CheckCircle",
+            "title": "Productos premium",
+            "text": "<p>Selección cuidada para una experiencia de compra moderna y confiable.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_yatXin": {
+          "type": "column",
+          "settings": {
+            "icon": "Public",
+            "title": "Envío rápido",
+            "text": "<p>Seguimiento claro y despacho rápido para que recibas tu pedido con confianza.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qThet3": {
+          "type": "column",
+          "settings": {
+            "icon": "Money",
+            "title": "Garantía segura",
+            "text": "<p>Devoluciones sencillas y atención al cliente enfocada en tu satisfacción.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_JYN3w8",
+        "column_yatXin",
+        "column_qThet3"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 68,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_KgbpWX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qTJTK4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lo más buscado",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qTJTK4"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {}
+    },
+    "featured_product_DUEQK8": {
+      "type": "featured-product",
+      "blocks": {
+        "text_4KwP7d": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>Producto destacado</strong>",
+            "text_style": "subtitle"
+          }
+        },
+        "title_Bw8Y3F": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XxgkPR": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_DFPCY8": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_CHEANa": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_jCqKGB": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_4KwP7d",
+        "title_Bw8Y3F",
+        "price_XxgkPR",
+        "variant_picker_DFPCY8",
+        "quantity_selector_CHEANa",
+        "buy_buttons_jCqKGB"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "",
+        "color_scheme": "scheme-1",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    },
+    "testimonials_dngRaR": {
+      "type": "testimonials",
+      "blocks": {
+        "column_YgYXe4": {
+          "type": "column",
+          "settings": {
+            "title": "Productos increíbles",
+            "text": "<p>“La calidad superó mis expectativas y el envío fue muy rápido. Una tienda en la que confío.”</p>",
+            "image_pos": "below_description",
+            "author": "<em><strong>María G.</strong></em>"
+          }
+        },
+        "column_4P8QAn": {
+          "type": "column",
+          "settings": {
+            "title": "Atención impecable",
+            "text": "<p>“Respuesta rápida a mis dudas y un proceso de compra suave. Excelente servicio.”</p>",
+            "image_pos": "below_description",
+            "author": "<em><strong>Javier R.</strong></em>"
+          }
+        },
+        "column_hUznym": {
+          "type": "column",
+          "settings": {
+            "title": "Entrega puntual",
+            "text": "<p>“Recibí mi pedido antes de lo esperado, todo llegó en perfectas condiciones.”</p>",
+            "image_pos": "below_description",
+            "author": "<em><strong>Ana S.</strong></em>"
+          }
+        }
+      },
+      "block_order": [
+        "column_YgYXe4",
+        "column_4P8QAn",
+        "column_hUznym"
+      ],
+      "settings": {
+        "title": "Reseñas reales",
+        "testimonials_per_row": 3,
+        "gap": 20,
+        "show_stars": true,
+        "stars_color": "#ffd700",
+        "background_color": "#eeeef6",
+        "show_quotes": true,
+        "padding_top": 56,
+        "padding_bottom": 68
+      }
+    },
+    "image_with_text_WVC6Ch": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_iT36HQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Calidad que inspira",
+            "heading_size": "h1"
+          }
+        },
+        "text_Uf3Pmz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We believe in enhancing your everyday experiences by providing you with a curated selection of high-quality products that cater to various aspects of your life. Established with a passion for delivering convenience, style, and innovation, we have become your go-to destination for all your everyday needs.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iT36HQ",
+        "text_Uf3Pmz"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_94GBg4": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_fYpHbj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Recibe ofertas exclusivas",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_QbpEP8": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sé el primero en conocer lanzamientos y promociones especiales.</p>"
+          }
+        },
+        "email_form_LnhkKf": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_fYpHbj",
+        "paragraph_QbpEP8",
+        "email_form_LnhkKf"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 76,
+        "padding_bottom": 88
+      }
+    },
+    "section_divider_qbL6Uj": {
+      "type": "section-divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": false,
+        "background_color": "#ffffff",
+        "shape_color": "#212240",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "multicolumn_RUjpY8",
+    "rich_text_KgbpWX",
+    "featured_collection",
+    "featured_product_DUEQK8",
+    "testimonials_dngRaR",
+    "image_with_text_WVC6Ch",
+    "newsletter_94GBg4",
+    "section_divider_qbL6Uj"
+  ]
+}
